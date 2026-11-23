@@ -5,8 +5,8 @@ Play the demo of **World Map, Minimap & Compass System**, an Unreal Engine plugi
 ## Download
 
 - [Latest release](../../releases/latest): `MapsDemo-Win64.zip`, for Windows 10 or 11, 64-bit.
-- Unzip it anywhere and run `MapsDemo.exe`.
-- The demo shows the plugin's version 1.0.0, the same one sold on Fab.
+- Unzip it anywhere and run `MapsDemo12.exe`.
+- The demo shows the plugin's version 1.2.0, the same one sold on Fab.
 
 ## Controls
 
@@ -14,13 +14,16 @@ Play the demo of **World Map, Minimap & Compass System**, an Unreal Engine plugi
 |---|---|---|
 | Move | W A S D | Left stick |
 | Look | Mouse | Right stick |
-| World map | M | Menu |
-| Zoom the map | Wheel | Triggers |
-| Pan | Drag | Right stick |
-| Track a place, travel by waystone | Click | Left stick, A |
-| Pin | Right-click | X |
-| Close the map | M, Esc | B |
+| Jump | Space | A |
+| Run | Shift, held | Left stick click, held |
+| World map | Tab, M | Menu |
+| On the map: zoom, pan, track, pin | As its hint line shows |  |
+| Change the look | L | D-pad left |
+| Trail to what you track | T | Left bumper |
+| Controls card | I | D-pad down |
+| Guide | G | D-pad right |
 | Save, load the map | F5, F9 |  |
+| Start over | R, twice | D-pad up, twice |
 
 ## More
 
