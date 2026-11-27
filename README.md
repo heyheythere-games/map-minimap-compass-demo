@@ -5,8 +5,8 @@ Play the demo of **World Map, Minimap & Compass System**, an Unreal Engine plugi
 ## Download
 
 - [Latest release](../../releases/latest): `MapsDemo-Win64.zip`, for Windows 10 or 11, 64-bit.
-- Unzip it anywhere and run `MapsDemo12.exe`.
-- The demo shows the plugin's version 1.2.0, the same one sold on Fab.
+- Unzip it anywhere and run `MapsDemo13.exe`.
+- The demo shows the plugin's version 1.3.0, the same one sold on Fab.
 
 ## Controls
 
