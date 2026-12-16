@@ -1,12 +1,13 @@
-# World Map, Minimap & Compass System: playable demo
+# World Map, Minimap & Compass System · Windows demo
 
-Play the demo of **World Map, Minimap & Compass System**, an Unreal Engine plugin by heyheythere, before you buy it.
+Explore the valley, mark a destination and track it on the minimap.
 
 ## Download
 
-- [Latest release](../../releases/latest): `MapsDemo-Win64.zip`, for Windows 10 or 11, 64-bit.
-- Unzip it anywhere and run `MapsDemo13.exe`.
-- The demo shows the plugin's version 1.3.0, the same one sold on Fab.
+[Get the 64-bit Windows demo](https://github.com/heyheythere-games/map-minimap-compass-demo/releases/latest) for Windows 10 or 11.
+Extract **MapsDemo-Win64.zip** and run **MapsDemo.exe**.
+
+This demo shows version 1.4.0. The version available on Fab may differ while updates are under review.
 
 ## Controls
 
@@ -17,7 +18,7 @@ Play the demo of **World Map, Minimap & Compass System**, an Unreal Engine plugi
 | Jump | Space | A |
 | Run | Shift, held | Left stick click, held |
 | World map | Tab, M | Menu |
-| On the map: zoom, pan, track, pin | As its hint line shows |  |
+| Zoom, pan, track or pin on the map | As its hint line shows |  |
 | Change the look | L | D-pad left |
 | Trail to what you track | T | Left bumper |
 | Controls card | I | D-pad down |
@@ -27,5 +28,4 @@ Play the demo of **World Map, Minimap & Compass System**, an Unreal Engine plugi
 
 ## More
 
-- Guide: https://heyheythere.com/docs/map-minimap-compass/
-- Support: spyridwn.pd@gmail.com
+[Illustrated guide](https://heyheythere.com/docs/map-minimap-compass/) · [Support](mailto:spyridwn.pd@gmail.com)
