@@ -7,7 +7,7 @@ Explore the valley, mark a destination and track it on the minimap.
 [Get the 64-bit Windows demo](https://github.com/heyheythere-games/map-minimap-compass-demo/releases/latest) for Windows 10 or 11.
 Extract **MapsDemo-Win64.zip** and run **MapsDemo.exe**.
 
-This demo shows version 1.4.0. The version available on Fab may differ while updates are under review.
+The 1.5.0 demo follows the valley survey. The [workshop example](https://heyheythere.com/docs/map-minimap-compass/how-to/#find-the-blacksmith) shows how to route a player through an unlocked entrance in your own level.
 
 ## Controls
 
@@ -28,4 +28,4 @@ This demo shows version 1.4.0. The version available on Fab may differ while upd
 
 ## More
 
-[Illustrated guide](https://heyheythere.com/docs/map-minimap-compass/) · [Support](mailto:spyridwn.pd@gmail.com)
+[Get it on Fab](https://www.fab.com/listings/03dccdb5-8d65-40b5-881f-183102d4e35f) · [Illustrated guide](https://heyheythere.com/docs/map-minimap-compass/) · [Support](mailto:spyridwn.pd@gmail.com)
